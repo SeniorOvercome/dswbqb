@@ -1,0 +1,30 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# Secret & konfigurasi lokal — JANGAN ikut ter-bake ke image
+.env
+.env.*
+!.env.example
+data/telegram_config.json
+
+# VCS & metadata
+.git
+.gitignore
+.gitattributes
+.github
+
+# Runtime artifacts
+__pycache__
+**/__pycache__
+*.pyc
+.pytest_cache
+logs/
+tmp/
+
+# Data besar / regenerable (DB dibuat ulang & diunduh ulang saat runtime)
+data/stock_market.db*
+data/raw/
+data/processed/
+
+# Tooling lokal
+.vscode
+.idea
+.claude

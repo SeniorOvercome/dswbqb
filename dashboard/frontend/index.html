@@ -1,0 +1,1506 @@
+<!-- 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AKSA | Quantitative Stock Intelligence — Autonomous IDX Screener</title>
+    <meta name="description"
+        content="AKSA (Quantitative Stock Intelligence) — Autonomous screener engineered for the Indonesia Stock Exchange (IDX / BEI). Evaluates 700+ equities daily using quantitative decision trees, 20+ technical indicators, and multi-agent risk consensus.">
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M15.2 3.5L3 28H13V20.5L10.5 20.5L15.2 11.5V3.5Z' fill='%23111111'/><path d='M16.8 3.5V11.5L21.5 20.5L19 20.5V28H29L16.8 3.5Z' fill='%230051C3'/></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/landing.css">
+
+</head>
+
+<body class="no-js">
+<script>document.body.classList.remove('no-js');</script>
+<noscript>
+    <div role="alert" style="max-width: 720px; margin: 16px auto 0; padding: 12px 18px; background-color: rgba(229, 193, 88, 0.1); border: 1px solid #E5C158; border-radius: 6px; font-family: 'Montserrat', sans-serif; font-size: 13.5px; line-height: 1.6; color: #404040;">
+        <strong>JavaScript dinonaktifkan.</strong> Sebagian interaksi (animasi scroll, navigasi halus) tidak akan berfungsi. Konten tetap dapat dibaca penuh.
+    </div>
+</noscript>
+
+    <!-- MAIN PAGE CONTENT -->
+    <div class="page-content">
+
+        <!-- TOP NAVIGATION -->
+        <nav class="top-nav" role="navigation" aria-label="Main navigation">
+            <a href="#hero" class="nav-brand" id="nav-brand" title="AKSA — Quantitative Stock Intelligence">
+                <svg class="aksa-logo-mark" viewBox="0 0 32 32" width="26" height="26" fill="none"
+                    xmlns="http://www.w3.org/2000/svg" aria-label="AKSA Apex Alpha Mark">
+                    <defs>
+                        <linearGradient id="aksaCobaltGradNav" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#0066FF" />
+                            <stop offset="100%" stop-color="#0040B0" />
+                        </linearGradient>
+                    </defs>
+                    <!-- Left Obsidian Pillar -->
+                    <path d="M15.2 3.5L3 28H13V20.5L10.5 20.5L15.2 11.5V3.5Z" fill="#111111" />
+                    <!-- Right Cobalt Alpha Wing -->
+                    <path d="M16.8 3.5V11.5L21.5 20.5L19 20.5V28H29L16.8 3.5Z" fill="url(#aksaCobaltGradNav)" />
+                </svg>
+                <span class="nav-brand-text">AKSA<span class="accent">.</span></span>
+                <span class="nav-brand-tag">QUANTITATIVE</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#live-intelligence" class="nav-link">Market Signals</a>
+                <a href="#features" class="nav-link">Architecture</a>
+                <a href="#pipeline" class="nav-link">Pipeline</a>
+                <a href="#performance" class="nav-link">Telemetry</a>
+                <a href="dashboard.html" class="nav-cta-drawer">Launch AKSA Terminal →</a>
+            </div>
+            <div class="nav-actions-wrap">
+                <a href="dashboard.html" class="nav-cta">
+                    <span class="nav-cta-text-full">Launch Terminal →</span>
+                    <span class="nav-cta-text-mobile">Terminal</span>
+                </a>
+                <button class="nav-mobile-toggle" id="navMobileToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span class="hamburger-bar"></span>
+                    <span class="hamburger-bar"></span>
+                    <span class="hamburger-bar"></span>
+                </button>
+            </div>
+        </nav>
+
+        <!-- HERO SECTION (MINIMAL SINGLE-COLUMN CENTERED EDITORIAL) -->
+        <header class="hero" id="hero">
+            <div class="hero-layout">
+
+                <!-- 🟢 Modern Status Pill Badge (Centered) -->
+                <div class="hero-live-badge">
+                    <span class="live-pulse-dot"></span>
+                    <span>AKSA · Autonomous Stock Screener for 700+ IDX Equities</span>
+                </div>
+
+                <!-- Monolithic Centered Title Stack with Clean Vector Overlay -->
+                <div class="hero-title-wrap">
+                    <!-- Subtle Centered Geometric Architecture Background Graphic -->
+                    <div class="hero-title-monogram" aria-hidden="true">
+                        <svg viewBox="0 0 600 600" preserveAspectRatio="xMidYMid meet">
+                            <!-- Geometric Construction Circles -->
+                            <circle cx="300" cy="300" r="250" stroke="#EDEDED" stroke-width="1" />
+                            <circle cx="300" cy="300" r="160" stroke="#EDEDED" stroke-width="0.8" stroke-dasharray="4 6"
+                                opacity="0.6" />
+
+                            <!-- Apex Alpha Blueprint Geometry -->
+                            <path d="M 288 80 L 80 490 H 240 V 370 L 200 370 L 288 210 V 80 Z" stroke="#1C1C1C"
+                                stroke-width="1.8" fill="none" opacity="0.35" />
+                            <path d="M 312 80 V 210 L 400 370 L 360 370 V 490 H 520 L 312 80 Z" stroke="#0051C3"
+                                stroke-width="2" fill="none" opacity="0.5" />
+
+                            <!-- Ascending Alpha Vector -->
+                            <line x1="300" y1="490" x2="300" y2="40" stroke="#0051C3" stroke-width="1.4"
+                                stroke-dasharray="6 4" opacity="0.4" />
+                            <polygon points="300,30 293,48 307,48" fill="#0051C3" opacity="0.6" />
+
+                            <!-- Telemetry Coordinates -->
+                            <text x="60" y="310" font-family="ui-monospace, monospace" font-size="9" fill="#737373"
+                                letter-spacing="1">AKSA · VECTOR MATRIX</text>
+                            <text x="440" y="310" font-family="ui-monospace, monospace" font-size="9" fill="#0051C3"
+                                letter-spacing="1">TARGET MODEL +3.0%</text>
+                        </svg>
+                    </div>
+
+                    <h1 class="hero-title">
+                        <span class="hero-title-primary">QUANTITATIVE EDGE</span>
+                        <span class="hero-title-connector">for</span>
+                        <span class="hero-title-primary">INDONESIAN MARKETS</span>
+                    </h1>
+                </div>
+
+                <!-- Punchy, High-Converting Hero Description -->
+                <p class="hero-desc hero-editorial-body">
+                    AKSA evaluates 700+ IDX tickers daily using 20+ technical indicators, news risk filtering, and
+                    5-agent consensus. Target Model +3.0% / SL -1.5%. Bukan jaminan profit — saham berisiko rugi.
+                </p>
+
+                <!-- Fully Rounded Pill CTA Actions (Centered) -->
+                <div class="hero-cta-actions">
+                    <a href="dashboard.html" class="hero-btn-pill-primary">
+                        Launch AKSA Terminal →
+                    </a>
+                    <a href="#live-intelligence" class="hero-btn-pill-secondary">
+                        View Daily Signals
+                    </a>
+                </div>
+
+                <!-- Trust Indicators Row (Centered) -->
+                <div class="hero-trust-row">
+                    <span>700+ Tickers Screened</span>
+                    <span class="trust-sep">·</span>
+                    <span>Updated Daily at 16:05 WIB</span>
+                    <span class="trust-sep">·</span>
+                    <span>Free Open Access</span>
+                </div>
+
+            </div>
+        </header>
+
+        <!-- SECTION 00: MARKET INTELLIGENCE & SIGNALS -->
+        <section class="section section-live-intel" id="live-intelligence">
+            <div class="section-hdr reveal">
+                <h2>Market Intelligence &amp; Signals</h2>
+                <span>00 · Quant-Screened Setups</span>
+            </div>
+            <p class="legal-microcopy reveal" style="margin:0 0 16px">Contoh tampilan hasil skrining kuantitatif —
+                sinyal riset, bukan perintah beli/jual. Saham berisiko rugi. DYOR.</p>
+
+            <div class="intel-grid reveal">
+                <!-- Card 1: Momentum Topology -->
+                <div class="intel-card">
+                    <div class="intel-card-hdr">
+                        <span>Momentum Topology</span>
+                        <span style="color: var(--c-blue); font-weight: 600;">Active Alpha Vector</span>
+                    </div>
+                    <div class="intel-card-body">
+                        <svg viewBox="0 0 460 110" preserveAspectRatio="xMidYMid meet"
+                            style="width: 100%; height: 110px; display: block;">
+                            <!-- Background Fine Coordinate Grid -->
+                            <line x1="0" y1="25" x2="460" y2="25" stroke="#EBEBEB" stroke-width="1" />
+                            <line x1="0" y1="55" x2="460" y2="55" stroke="#EBEBEB" stroke-width="1" />
+                            <line x1="0" y1="85" x2="460" y2="85" stroke="#EBEBEB" stroke-width="1" />
+
+                            <!-- Dashed Upward Trend Corridor -->
+                            <path d="M 20 90 L 110 75 L 190 82 L 270 50 L 350 42 L 430 18" fill="none" stroke="#EBEBEB"
+                                stroke-width="1.2" stroke-dasharray="3 3" />
+                            <path d="M 20 98 L 110 83 L 190 90 L 270 58 L 350 50 L 430 26" fill="none" stroke="#EBEBEB"
+                                stroke-width="0.8" stroke-dasharray="2 4" />
+
+                            <!-- Interconnected Network Vectors -->
+                            <line x1="25" y1="88" x2="95" y2="70" stroke="#404040" stroke-width="1.4" />
+                            <line x1="95" y1="70" x2="160" y2="76" stroke="#404040" stroke-width="1.4" />
+                            <line x1="160" y1="76" x2="230" y2="44" stroke="#404040" stroke-width="1.4" />
+                            <line x1="230" y1="44" x2="300" y2="52" stroke="#404040" stroke-width="1.4" />
+                            <line x1="300" y1="52" x2="370" y2="28" stroke="#404040" stroke-width="1.4" />
+                            <line x1="370" y1="28" x2="435" y2="15" stroke="#0051C3" stroke-width="2" />
+
+                            <!-- Branching Line Vectors -->
+                            <line x1="95" y1="70" x2="150" y2="34" stroke="#8C8C8C" stroke-width="0.9"
+                                stroke-dasharray="2 2" />
+                            <line x1="150" y1="34" x2="230" y2="44" stroke="#8C8C8C" stroke-width="0.9"
+                                stroke-dasharray="2 2" />
+                            <line x1="230" y1="44" x2="290" y2="22" stroke="#8C8C8C" stroke-width="0.9"
+                                stroke-dasharray="2 2" />
+                            <line x1="290" y1="22" x2="370" y2="28" stroke="#8C8C8C" stroke-width="0.9"
+                                stroke-dasharray="2 2" />
+
+                            <!-- Nodes -->
+                            <circle cx="25" cy="88" r="3.5" fill="#404040" />
+                            <circle cx="95" cy="70" r="3.5" fill="#404040" />
+                            <circle cx="150" cy="34" r="2.5" fill="#8C8C8C" />
+                            <circle cx="160" cy="76" r="3.5" fill="#404040" />
+                            <circle cx="230" cy="44" r="4" fill="#404040" />
+                            <circle cx="290" cy="22" r="2.5" fill="#8C8C8C" />
+                            <circle cx="300" cy="52" r="3.5" fill="#404040" />
+                            <circle cx="370" cy="28" r="4.5" fill="#404040" />
+
+                            <!-- Glowing Alpha Node -->
+                            <circle cx="435" cy="15" r="6" fill="#0051C3" stroke="#FFFFFF" stroke-width="1.5" />
+                            <circle cx="435" cy="15" r="10" fill="none" stroke="#0051C3" stroke-width="0.8"
+                                opacity="0.6" />
+                            <text x="360" y="98" font-family="ui-monospace, monospace" font-size="8.5" font-weight="600"
+                                fill="#0051C3">TARGET: ALPHA +3.0%</text>
+                        </svg>
+                    </div>
+                    <div class="intel-card-footer">
+                        <span>14-Day Momentum</span>
+                        <span style="color: var(--c-blue); font-weight: 600;">+3.0% Exp. Alpha</span>
+                    </div>
+                </div>
+
+                <!-- Card 2: System Telemetry Feed -->
+                <div class="intel-card">
+                    <div class="intel-card-hdr">
+                        <span>System Telemetry Feed</span>
+                        <span class="telemetry-clock">16:05:00 WIB</span>
+                    </div>
+                    <div class="intel-telemetry-body">
+                        <div class="intel-tele-row">
+                            <span class="t-k">EXECUTION CYCLE:</span>
+                            <span class="t-v">DAILY SCAN (700+ IDX STOCKS)</span>
+                        </div>
+                        <div class="intel-tele-row">
+                            <span class="t-k">RISK SHIELD:</span>
+                            <span class="t-v" style="color: var(--c-sell);">-25% NEWS VETO ACTIVE</span>
+                        </div>
+                        <div class="intel-tele-row">
+                            <span class="t-k">PIPELINE LATENCY:</span>
+                            <span class="t-v">&lt;5ms IN-MEMORY BUS</span>
+                        </div>
+                        <div class="intel-tele-row">
+                            <span class="t-k">POSITION SIZING:</span>
+                            <span class="t-v">HALF-KELLY (0.5x ALLOCATION)</span>
+                        </div>
+                    </div>
+                    <div class="intel-card-footer">
+                        <span>Agent Consensus</span>
+                        <span style="color: var(--c-blue); font-weight: 600;">5/5 Unanimous Alignment</span>
+                    </div>
+                </div>
+
+                <!-- Card 3: AKSA Terminal Signal Card -->
+                <div class="intel-card">
+                    <div class="terminal-mockup-header">
+                        <div class="terminal-mockup-left">
+                            <div class="terminal-dots">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <span class="terminal-title">Live Signals</span>
+                        </div>
+                        <span class="terminal-badge">16:05 WIB</span>
+                    </div>
+
+                    <div class="terminal-signal-list">
+                        <div style="background:#FFFFFF; padding:8px 16px; border-bottom:1px solid var(--c-border);">
+                            <p class="legal-microcopy" style="margin:0;">Contoh ilustrasi — sinyal riset, bukan perintah beli/jual. Harga contoh, bukan rekomendasi harga.</p>
+                        </div>
+                        <div class="terminal-signal-header" style="background:#FAFAFA; padding:8px 20px; display:grid; grid-template-columns:1.15fr 0.95fr 1.25fr 0.85fr; gap:8px; font-family:var(--font-mono); font-size:9px; font-weight:600; color:var(--c-muted); letter-spacing:0.5px; border-bottom:1px solid var(--c-border); text-transform:uppercase;">
+                            <span>Emiten</span>
+                            <span style="text-align:right">Harga (Conf)</span>
+                            <span>Target TP / SL</span>
+                            <span style="text-align:right">Kelly Size</span>
+                        </div>
+                        <!-- Signal 1 -->
+                        <div class="terminal-signal-row">
+                            <div class="sig-col-ticker">
+                                <span class="sig-badge buy">BUY</span>
+                                <span class="sig-ticker">BBCA.JK</span>
+                            </div>
+                            <div class="sig-col-price">
+                                <span class="sig-val">IDR 10,250</span>
+                                <span class="sig-score">CONF: 92%</span>
+                            </div>
+                            <div class="sig-col-target">
+                                <span class="sig-tp">+3.0% TP (10,550)</span>
+                                <span class="sig-sl">-1.5% SL (10,100)</span>
+                            </div>
+                            <div class="sig-col-sizing">
+                                <span class="sig-sizing-val">14.2%</span>
+                                <span class="sig-sizing-lbl">KELLY SIZING</span>
+                            </div>
+                        </div>
+
+                        <!-- Signal 2 -->
+                        <div class="terminal-signal-row">
+                            <div class="sig-col-ticker">
+                                <span class="sig-badge buy">BUY</span>
+                                <span class="sig-ticker">BBRI.JK</span>
+                            </div>
+                            <div class="sig-col-price">
+                                <span class="sig-val">IDR 4,850</span>
+                                <span class="sig-score">CONF: 88%</span>
+                            </div>
+                            <div class="sig-col-target">
+                                <span class="sig-tp">+3.0% TP (5,000)</span>
+                                <span class="sig-sl">-1.5% SL (4,780)</span>
+                            </div>
+                            <div class="sig-col-sizing">
+                                <span class="sig-sizing-val">12.0%</span>
+                                <span class="sig-sizing-lbl">KELLY SIZING</span>
+                            </div>
+                        </div>
+
+                        <!-- Signal 3 -->
+                        <div class="terminal-signal-row">
+                            <div class="sig-col-ticker">
+                                <span class="sig-badge buy">BUY</span>
+                                <span class="sig-ticker">TLKM.JK</span>
+                            </div>
+                            <div class="sig-col-price">
+                                <span class="sig-val">IDR 2,940</span>
+                                <span class="sig-score">CONF: 85%</span>
+                            </div>
+                            <div class="sig-col-target">
+                                <span class="sig-tp">+3.0% TP (3,030)</span>
+                                <span class="sig-sl">-1.5% SL (2,895)</span>
+                            </div>
+                            <div class="sig-col-sizing">
+                                <span class="sig-sizing-val">10.5%</span>
+                                <span class="sig-sizing-lbl">KELLY SIZING</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="intel-card-footer">
+                        <span>Consensus: 5/5 Unanimous</span>
+                        <span>Latency: &lt;5ms</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECTION 01: QUANTITATIVE ARCHITECTURE (INTERCONNECTED TELEMETRY BUS) -->
+        <section class="section" id="features">
+            <div class="section-hdr reveal">
+                <h2>Quantitative Architecture</h2>
+                <span>01 · Core System Engine</span>
+            </div>
+
+            <!-- Interconnected Telemetry Bus Wrapper -->
+            <div class="feat-interconnect-wrap">
+
+                <!-- Feature 1: Macro & News (Native Vector Blueprint) -->
+                <div class="feat-row">
+                    <div class="feat-copy reveal reveal-left">
+                        <div class="feat-connector-line">
+                            <span>System Spec 01</span>
+                            <span>Macro &amp; Sentiment Radar</span>
+                        </div>
+                        <h3 class="feat-h3">Macroeconomic Radar &amp; News Risk Shield</h3>
+                        <p class="feat-p">
+                            <strong>Continuous real-time scanning</strong> of IHSG macro trajectory, currency dynamics,
+                            and corporate news streams. Automatically applies an asymmetric -25% veto on negative
+                            catalysts to keep capital safe.
+                        </p>
+                        <span class="feat-glossary-tag">
+                            <strong>Risk filter:</strong> Model statistik memangkas skor kandidat berkatalis negatif;
+                            bukan proteksi modal atau jaminan hasil.
+                        </span>
+                    </div>
+                    <div class="feat-visual reveal reveal-right delay-1">
+                        <span class="feat-visual-tag">Node 01 · Macro Radar</span>
+                        <!-- 100% Native Vector Blueprint: Polar Radar & IHSG Curve -->
+                        <svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid meet">
+                            <defs>
+                                <pattern id="radarGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+                                    <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#EBEBEB" stroke-width="0.75" />
+                                </pattern>
+                                <pattern id="halftoneSweep" width="6" height="6" patternUnits="userSpaceOnUse">
+                                    <circle cx="3" cy="3" r="1.5" fill="#404040" />
+                                </pattern>
+                            </defs>
+                            <rect width="640" height="400" fill="#FFFFFF" />
+                            <rect width="640" height="400" fill="url(#radarGrid)" opacity="0.8" />
+
+                            <!-- Header Bar -->
+                            <text x="32" y="36" font-family="ui-monospace, monospace" font-size="12" font-weight="600"
+                                fill="#404040" letter-spacing="0.5">Macroeconomic Radar · IHSG Telemetry</text>
+                            <line x1="32" y1="46" x2="608" y2="46" stroke="#EBEBEB" stroke-width="1.5" />
+
+                            <!-- Polar Coordinate System Left (Vertically Centered with Full Degree Label Clearance) -->
+                            <g transform="translate(155, 175)">
+                                <!-- Concentric Radar Circles -->
+                                <circle cx="0" cy="0" r="96" fill="none" stroke="#404040" stroke-width="1.5" />
+                                <circle cx="0" cy="0" r="70" fill="none" stroke="#404040" stroke-width="1"
+                                    stroke-dasharray="4 3" />
+                                <circle cx="0" cy="0" r="44" fill="none" stroke="#404040" stroke-width="1" />
+                                <circle cx="0" cy="0" r="18" fill="none" stroke="#404040" stroke-width="0.8" />
+
+                                <!-- Radar Axes -->
+                                <line x1="-104" y1="0" x2="104" y2="0" stroke="#404040" stroke-width="1" />
+                                <line x1="0" y1="-104" x2="0" y2="104" stroke="#404040" stroke-width="1" />
+                                <line x1="-72" y1="-72" x2="72" y2="72" stroke="#EBEBEB" stroke-width="1"
+                                    stroke-dasharray="3 3" />
+                                <line x1="-72" y1="72" x2="72" y2="-72" stroke="#EBEBEB" stroke-width="1"
+                                    stroke-dasharray="3 3" />
+
+                                <!-- Sweep Sector with Halftone Pattern -->
+                                <path d="M 0 0 L 0 -96 A 96 96 0 0 1 83 -48 Z" fill="url(#halftoneSweep)"
+                                    opacity="0.35" />
+
+                                <!-- Degree Labels (All 4 Quadrants Fully Visible) -->
+                                <text x="5" y="-102" font-family="ui-monospace, monospace" font-size="9.5"
+                                    font-weight="600" fill="#595959">090°</text>
+                                <text x="108" y="4" font-family="ui-monospace, monospace" font-size="9.5"
+                                    font-weight="600" fill="#595959">000°</text>
+                                <text x="5" y="112" font-family="ui-monospace, monospace" font-size="9.5"
+                                    font-weight="600" fill="#595959">270°</text>
+                                <text x="-132" y="4" font-family="ui-monospace, monospace" font-size="9.5"
+                                    font-weight="600" fill="#595959">180°</text>
+                            </g>
+
+                            <!-- Trajectory Vector & Financial Chart Right -->
+                            <g transform="translate(320, 62)">
+                                <rect x="0" y="0" width="288" height="238" fill="#FFFFFF" stroke="#EBEBEB"
+                                    stroke-width="1.5" rx="8" />
+                                <line x1="0" y1="30" x2="288" y2="30" stroke="#EBEBEB" stroke-width="1" />
+                                <text x="12" y="20" font-family="Montserrat, sans-serif" font-size="11"
+                                    font-weight="600" fill="#404040">JAKARTA COMPOSITE INDEX</text>
+
+                                <!-- Grid Lines -->
+                                <line x1="0" y1="85" x2="288" y2="85" stroke="#FAFAFA" stroke-width="1" />
+                                <line x1="0" y1="130" x2="288" y2="130" stroke="#FAFAFA" stroke-width="1" />
+                                <line x1="0" y1="175" x2="288" y2="175" stroke="#FAFAFA" stroke-width="1" />
+
+                                <!-- Undulating Candlestick Trend Line -->
+                                <polyline points="17,172 44,146 78,180 111,116 144,128 178,74 211,90 244,46 272,36"
+                                    fill="none" stroke="#404040" stroke-width="2.5" />
+
+                                <!-- Node Points -->
+                                <circle cx="17" cy="172" r="3" fill="#404040" />
+                                <circle cx="44" cy="146" r="3" fill="#404040" />
+                                <circle cx="78" cy="180" r="3" fill="#404040" />
+                                <circle cx="111" cy="116" r="3" fill="#404040" />
+                                <circle cx="144" cy="128" r="3" fill="#404040" />
+                                <circle cx="178" cy="74" r="3" fill="#404040" />
+                                <circle cx="211" cy="90" r="3" fill="#404040" />
+                                <circle cx="244" cy="46" r="3" fill="#404040" />
+                                <circle cx="272" cy="36" r="5" fill="#0051C3" />
+
+                                <text x="182" y="32" font-family="ui-monospace, monospace" font-size="10.5"
+                                    font-weight="600" fill="#0051C3">PEAK: 7,340</text>
+                            </g>
+
+                            <!-- Bottom Metrics Strip -->
+                            <g transform="translate(32, 318)">
+                                <rect x="0" y="0" width="180" height="68" fill="#FFFFFF" stroke="#EBEBEB"
+                                    stroke-width="1.3" rx="8" />
+                                <text x="12" y="18" font-family="ui-monospace, monospace" font-size="9.5"
+                                    font-weight="600" fill="#595959">USD/IDR EXCHANGE RATE</text>
+                                <text x="12" y="40" font-family="Montserrat, sans-serif" font-size="13"
+                                    font-weight="700" fill="#404040">15,820</text>
+                                <text x="12" y="58" font-family="ui-monospace, monospace" font-size="9"
+                                    fill="#595959">STABLE · VELOCITY +0.2%</text>
+
+                                <rect x="195" y="0" width="180" height="68" fill="#FFFFFF" stroke="#EBEBEB"
+                                    stroke-width="1.3" rx="8" />
+                                <text x="207" y="18" font-family="ui-monospace, monospace" font-size="9.5"
+                                    font-weight="600" fill="#595959">IHSG TREND REGIME</text>
+                                <text x="207" y="40" font-family="Montserrat, sans-serif" font-size="13"
+                                    font-weight="700" fill="#404040">UPTREND</text>
+                                <text x="207" y="58" font-family="ui-monospace, monospace" font-size="9"
+                                    fill="#595959">PRICE ABOVE SMA-20</text>
+
+                                <rect x="390" y="0" width="186" height="68" fill="#FFFFFF" stroke="#EBEBEB"
+                                    stroke-width="1.3" rx="8" />
+                                <text x="402" y="18" font-family="ui-monospace, monospace" font-size="9.5"
+                                    font-weight="600" fill="#595959">NEGATIVE NEWS VETO</text>
+                                <text x="402" y="40" font-family="Montserrat, sans-serif" font-size="13"
+                                    font-weight="700" fill="#0051C3">-25% PENALTY</text>
+                                <text x="402" y="58" font-family="ui-monospace, monospace" font-size="9"
+                                    fill="#595959">ASYMMETRIC RISK FILTER</text>
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Feature 2: XGBoost Quant Matrix (Native Vector Blueprint) -->
+                <div class="feat-row reverse">
+                    <div class="feat-copy reveal reveal-right">
+                        <div class="feat-connector-line">
+                            <span>System Spec 02</span>
+                            <span>Quant Decision Engine</span>
+                        </div>
+                        <h3 class="feat-h3">Quantitative Matrix &amp; Multi-Factor Scoring</h3>
+                        <p class="feat-p">
+                            <strong>Calibrated decision matrix</strong> trained across 5 years of historical BEI trading
+                            data. Evaluates 20+ technical indicators (RSI, MACD, Stochastic %K, Money Flow, RVOL) to
+                            calculate objective breakout probabilities.
+                        </p>
+                        <span class="feat-glossary-tag">
+                            <strong>Systematic Edge:</strong> Replaces emotional guessing with disciplined mathematical
+                            probability computed across 700+ stocks in milliseconds.
+                        </span>
+                    </div>
+                    <div class="feat-visual reveal reveal-left delay-1">
+                        <span class="feat-visual-tag">Node 02 · Decision Matrix</span>
+                        <!-- 100% Native Vector Blueprint: Decision Tree & Indicator Matrix -->
+                        <svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid meet">
+                            <rect width="640" height="400" fill="#FFFFFF" />
+                            <rect width="640" height="400" fill="url(#radarGrid)" opacity="0.8" />
+
+                            <!-- Header Bar -->
+                            <text x="32" y="36" font-family="ui-monospace, monospace" font-size="12" font-weight="600"
+                                fill="#404040" letter-spacing="0.5">Decision Matrix · Indicator Factor Engine</text>
+                            <line x1="32" y1="46" x2="608" y2="46" stroke="#EBEBEB" stroke-width="1.5" />
+
+                            <!-- Left: Binary Tree Structure -->
+                            <g transform="translate(32, 62)">
+                                <rect x="0" y="0" width="270" height="240" fill="#FFFFFF" stroke="#EBEBEB"
+                                    stroke-width="1.5" rx="8" />
+                                <text x="12" y="20" font-family="ui-monospace, monospace" font-size="10"
+                                    font-weight="600" fill="#404040">Tree Depth: N-14 (5,200 Samples)</text>
+                                <line x1="0" y1="28" x2="270" y2="28" stroke="#EBEBEB" stroke-width="1" />
+
+                                <!-- Root Node -->
+                                <rect x="85" y="38" width="100" height="34" fill="#FAFAFA" stroke="#EBEBEB"
+                                    stroke-width="1.2" rx="4" />
+                                <text x="95" y="53" font-family="ui-monospace, monospace" font-size="9.5"
+                                    font-weight="600" fill="#404040">RSI &lt;= 38.5</text>
+                                <text x="95" y="66" font-family="ui-monospace, monospace" font-size="8.5"
+                                    fill="#595959">GAIN: 3.42</text>
+
+                                <!-- Branch Lines -->
+                                <polyline points="110,72 110,86 55,86 55,96" fill="none" stroke="#404040"
+                                    stroke-width="1.2" />
+                                <polyline points="160,72 160,86 215,86 215,96" fill="none" stroke="#404040"
+                                    stroke-width="1.2" />
+
+                                <!-- Depth 2 Nodes -->
+                                <rect x="12" y="96" width="90" height="32" fill="#FAFAFA" stroke="#EBEBEB"
+                                    stroke-width="1.2" rx="4" />
+                                <text x="20" y="111" font-family="ui-monospace, monospace" font-size="9"
+                                    font-weight="600" fill="#404040">MFI &lt;= 42</text>
+                                <text x="20" y="123" font-family="ui-monospace, monospace" font-size="8"
+                                    fill="#595959">GAIN: 1.80</text>
+
+                                <rect x="168" y="96" width="90" height="32" fill="#FAFAFA" stroke="#EBEBEB"
+                                    stroke-width="1.2" rx="4" />
+                                <text x="174" y="111" font-family="ui-monospace, monospace" font-size="9"
+                                    font-weight="600" fill="#404040">RVOL &gt; 1.5x</text>
+                                <text x="174" y="123" font-family="ui-monospace, monospace" font-size="8"
+                                    fill="#595959">GAIN: 2.15</text>
+
+                                <!-- Leaves -->
+                                <polyline points="40,128 40,146" fill="none" stroke="#404040" stroke-width="1.2" />
+                                <polyline points="75,128 75,146" fill="none" stroke="#404040" stroke-width="1.2" />
+                                <polyline points="195,128 195,146" fill="none" stroke="#404040" stroke-width="1.2" />
+                                <polyline points="230,128 230,146" fill="none" stroke="#404040" stroke-width="1.2" />
+
+                                <rect x="25" y="146" width="34" height="22" fill="#404040" rx="3" />
+                                <text x="42" y="157" font-family="ui-monospace, monospace" font-size="9"
+                                    font-weight="600" fill="#FFFFFF" text-anchor="middle"
+                                    dominant-baseline="central">+0.8</text>
+
+                                <rect x="60" y="146" width="34" height="22" fill="#404040" rx="3" />
+                                <text x="77" y="157" font-family="ui-monospace, monospace" font-size="9"
+                                    font-weight="600" fill="#FFFFFF" text-anchor="middle"
+                                    dominant-baseline="central">-0.3</text>
+
+                                <rect x="178" y="146" width="34" height="22" fill="#404040" rx="3" />
+                                <text x="195" y="157" font-family="ui-monospace, monospace" font-size="9"
+                                    font-weight="600" fill="#FFFFFF" text-anchor="middle"
+                                    dominant-baseline="central">+1.4</text>
+
+                                <rect x="214" y="146" width="34" height="22" fill="#0051C3" rx="3" />
+                                <text x="231" y="157" font-family="ui-monospace, monospace" font-size="9"
+                                    font-weight="600" fill="#FFFFFF" text-anchor="middle"
+                                    dominant-baseline="central">+3.2</text>
+                            </g>
+
+                            <!-- Right: Indicator Sparklines -->
+                            <g transform="translate(320, 62)">
+                                <rect x="0" y="0" width="288" height="240" fill="#FFFFFF" stroke="#EBEBEB"
+                                    stroke-width="1.5" rx="8" />
+                                <text x="12" y="20" font-family="ui-monospace, monospace" font-size="10"
+                                    font-weight="600" fill="#404040">Technical Matrix (20+ Signals)</text>
+                                <line x1="0" y1="28" x2="288" y2="28" stroke="#EBEBEB" stroke-width="1" />
+
+                                <!-- RSI 14 -->
+                                <text x="12" y="48" font-family="Montserrat, sans-serif" font-size="9.5"
+                                    font-weight="600" fill="#404040">RSI (14)</text>
+                                <line x1="65" y1="42" x2="270" y2="42" stroke="#EBEBEB" stroke-dasharray="2 2" />
+                                <line x1="65" y1="68" x2="270" y2="68" stroke="#EBEBEB" stroke-dasharray="2 2" />
+                                <polyline points="65,70 95,74 125,61 155,64 185,44 215,49 245,39 275,35" fill="none"
+                                    stroke="#404040" stroke-width="2.2" />
+
+                                <line x1="12" y1="82" x2="276" y2="82" stroke="#FAFAFA" stroke-width="1" />
+
+                                <!-- MACD Cross -->
+                                <text x="12" y="102" font-family="Montserrat, sans-serif" font-size="9.5"
+                                    font-weight="600" fill="#404040">MACD (12,26,9)</text>
+                                <line x1="120" y1="112" x2="270" y2="112" stroke="#404040" stroke-width="0.8" />
+                                <polyline points="120,122 150,117 180,109 210,102 240,92 275,82" fill="none"
+                                    stroke="#0051C3" stroke-width="2.2" />
+                                <polyline points="120,127 150,123 180,117 210,111 240,105 275,97" fill="none"
+                                    stroke="#8C8C8C" stroke-width="1.4" stroke-dasharray="3 2" />
+
+                                <line x1="12" y1="140" x2="276" y2="140" stroke="#FAFAFA" stroke-width="1" />
+
+                                <!-- Volume Bars -->
+                                <text x="12" y="160" font-family="Montserrat, sans-serif" font-size="9.5"
+                                    font-weight="600" fill="#404040">VOLUME 20MA</text>
+                                <rect x="110" y="210" width="10" height="22" fill="#404040" />
+                                <rect x="126" y="202" width="10" height="30" fill="#404040" />
+                                <rect x="142" y="217" width="10" height="15" fill="#404040" />
+                                <rect x="158" y="197" width="10" height="35" fill="#404040" />
+                                <rect x="174" y="188" width="10" height="44" fill="#404040" />
+                                <rect x="190" y="206" width="10" height="26" fill="#404040" />
+                                <rect x="206" y="184" width="10" height="48" fill="#404040" />
+                                <rect x="222" y="170" width="10" height="62" fill="#0051C3" />
+                                <rect x="238" y="176" width="10" height="56" fill="#404040" />
+                                <rect x="254" y="166" width="10" height="66" fill="#404040" />
+                            </g>
+
+                            <!-- Bottom Metrics Strip -->
+                            <g transform="translate(32, 318)">
+                                <rect x="0" y="0" width="180" height="68" fill="#FFFFFF" stroke="#EBEBEB"
+                                    stroke-width="1.3" rx="8" />
+                                <text x="12" y="18" font-family="ui-monospace, monospace" font-size="9.5"
+                                    font-weight="600" fill="#595959">TRAINING DATA</text>
+                                <text x="12" y="40" font-family="Montserrat, sans-serif" font-size="13"
+                                    font-weight="700" fill="#404040">5 YEARS HISTORY</text>
+                                <text x="12" y="58" font-family="ui-monospace, monospace" font-size="9"
+                                    fill="#595959">700+ BEI TICKERS DAILY</text>
+
+                                <rect x="195" y="0" width="180" height="68" fill="#FFFFFF" stroke="#EBEBEB"
+                                    stroke-width="1.3" rx="8" />
+                                <text x="207" y="18" font-family="ui-monospace, monospace" font-size="9.5"
+                                    font-weight="600" fill="#595959">FEATURE INPUTS</text>
+                                <text x="207" y="40" font-family="Montserrat, sans-serif" font-size="13"
+                                    font-weight="700" fill="#404040">20+ SIGNALS</text>
+                                <text x="207" y="58" font-family="ui-monospace, monospace" font-size="9"
+                                    fill="#595959">RSI · MACD · MFI · RVOL · ADX</text>
+
+                                <rect x="390" y="0" width="186" height="68" fill="#FFFFFF" stroke="#EBEBEB"
+                                    stroke-width="1.3" rx="8" />
+                                <text x="402" y="18" font-family="ui-monospace, monospace" font-size="9.5"
+                                    font-weight="600" fill="#595959">OPTIMIZATION</text>
+                                <text x="402" y="40" font-family="Montserrat, sans-serif" font-size="13"
+                                    font-weight="700" fill="#0051C3">OPTUNA TUNING</text>
+                                <text x="402" y="58" font-family="ui-monospace, monospace" font-size="9"
+                                    fill="#595959">BAYESIAN HYPERPARAM SEARCH</text>
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Feature 3: Multi-Agent Consensus (Native Vector Blueprint) -->
+                <div class="feat-row">
+                    <div class="feat-copy reveal reveal-left">
+                        <div class="feat-connector-line">
+                            <span>System Spec 03</span>
+                            <span>Risk Management</span>
+                        </div>
+                        <h3 class="feat-h3">Multi-Agent Consensus &amp; Half-Kelly Sizing</h3>
+                        <p class="feat-p">
+                            <strong>Five specialized autonomous quantitative agents</strong> debate every candidate
+                            stock (Technical, Sentiment, Macro, Bull/Bear, Risk Manager) to establish strict +3.0%
+                            targets, -1.5% stop losses, and optimal Half-Kelly allocations.
+                        </p>
+                        <span class="feat-glossary-tag">
+                            <strong>Downside Control:</strong> Asymmetric 2:1 reward-to-risk model target. Bukan jaminan
+                            hasil.
+                        </span>
+                    </div>
+                    <div class="feat-visual reveal reveal-right delay-1">
+                        <span class="feat-visual-tag">Node 03 · Multi-Agent Consensus</span>
+                        <!-- 100% Native Vector Blueprint: Bull vs Bear Balance & Kelly Sizing -->
+                        <svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid meet">
+                            <rect width="640" height="400" fill="#FFFFFF" />
+                            <rect width="640" height="400" fill="url(#radarGrid)" opacity="0.8" />
+
+                            <!-- Header Bar -->
+                            <text x="32" y="36" font-family="ui-monospace, monospace" font-size="12" font-weight="600"
+                                fill="#404040" letter-spacing="0.5">Multi-Agent Consensus &amp; Risk Sizing</text>
+                            <line x1="32" y1="46" x2="608" y2="46" stroke="#EBEBEB" stroke-width="1.5" />
+
+                            <!-- Fulcrum Balance Scale -->
+                            <g transform="translate(320, 155)">
+                                <!-- Fulcrum Base Triangle -->
+                                <polygon points="0,55 -25,95 25,95" fill="#404040" />
+                                <circle cx="0" cy="55" r="7" fill="#FFFFFF" stroke="#404040" stroke-width="2" />
+
+                                <!-- Inclined Balance Beam (Bull upward tilt) -->
+                                <line x1="-240" y1="15" x2="240" y2="95" stroke="#404040" stroke-width="4"
+                                    stroke-linecap="round" />
+
+                                <!-- Bull Force Upward Left -->
+                                <g transform="translate(-180, -20)">
+                                    <text x="-40" y="-30" font-family="Montserrat, sans-serif" font-size="14"
+                                        font-weight="700" fill="#404040">BULL CONSENSUS</text>
+                                    <text x="-40" y="-14" font-family="ui-monospace, monospace" font-size="10.5"
+                                        font-weight="600" fill="#0051C3">UPWARD MOMENTUM</text>
+                                    <!-- Force Arrow Up -->
+                                    <line x1="-55" y1="20" x2="-55" y2="-45" stroke="#0051C3" stroke-width="3" />
+                                    <polygon points="-55,-55 -62,-40 -48,-40" fill="#0051C3" />
+                                </g>
+
+                                <!-- Bear Resistance Downward Right -->
+                                <g transform="translate(160, 60)">
+                                    <text x="-30" y="-30" font-family="Montserrat, sans-serif" font-size="14"
+                                        font-weight="700" fill="#595959">BEAR RESISTANCE</text>
+                                    <text x="-30" y="-14" font-family="ui-monospace, monospace" font-size="10.5"
+                                        font-weight="500" fill="#8C8C8C">ABSORBED BY VOLUME</text>
+                                    <!-- Force Arrow Down -->
+                                    <line x1="85" y1="-30" x2="85" y2="25" stroke="#8C8C8C" stroke-width="3" />
+                                    <polygon points="85,35 78,20 92,20" fill="#8C8C8C" />
+                                </g>
+                            </g>
+
+                            <!-- Bottom Metrics Strip -->
+                            <g transform="translate(32, 280)">
+                                <rect x="0" y="0" width="180" height="80" fill="#FFFFFF" stroke="#EBEBEB"
+                                    stroke-width="1.3" rx="8" />
+                                <text x="12" y="20" font-family="ui-monospace, monospace" font-size="9.5"
+                                    font-weight="600" fill="#595959">CAPITAL SIZING</text>
+                                <text x="12" y="44" font-family="Montserrat, sans-serif" font-size="13"
+                                    font-weight="700" fill="#404040">HALF-KELLY (0.5×)</text>
+                                <text x="12" y="64" font-family="ui-monospace, monospace" font-size="9"
+                                    fill="#595959">f* = 0.5 · [p·R - (1-p)] / R</text>
+
+                                <rect x="195" y="0" width="180" height="80" fill="#FFFFFF" stroke="#EBEBEB"
+                                    stroke-width="1.3" rx="8" />
+                                <text x="207" y="20" font-family="ui-monospace, monospace" font-size="9.5"
+                                    font-weight="600" fill="#595959">RISK PARAMETERS</text>
+                                <text x="207" y="44" font-family="Montserrat, sans-serif" font-size="13"
+                                    font-weight="700" fill="#404040">+3.0% TP / -1.5% SL</text>
+                                <text x="207" y="64" font-family="ui-monospace, monospace" font-size="9"
+                                    fill="#595959">ASYMMETRIC RISK RATIO 2:1</text>
+                                <rect x="390" y="0" width="186" height="80" fill="#FFFFFF" stroke="#EBEBEB"
+                                    stroke-width="1.3" rx="8" />
+                                <text x="402" y="20" font-family="ui-monospace, monospace" font-size="9.5"
+                                    font-weight="600" fill="#595959">AGENT ALIGNMENT</text>
+                                <text x="402" y="44" font-family="Montserrat, sans-serif" font-size="13"
+                                    font-weight="700" fill="#0051C3">5/5 CONSENSUS VOTE</text>
+                                <text x="402" y="64" font-family="ui-monospace, monospace" font-size="9"
+                                    fill="#595959">TECH · SENT · MACRO · VETO</text>
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECTION 02: END-TO-END PIPELINE -->
+        <section class="section" id="pipeline">
+            <div class="section-hdr reveal">
+                <h2>Quantitative Execution Pipeline</h2>
+                <span>02 · Execution Cycle</span>
+            </div>
+
+            <div class="pipeline-track reveal">
+                <!-- Step 1: Ingestion Vector (Uniform 3-Row Monitor Card) -->
+                <div class="pipeline-cell">
+                    <span class="pipe-num">
+                        <span>01 · Data Ingestion</span>
+                    </span>
+                    <h3 class="pipe-h4">Data Ingestion</h3>
+                    <p class="pipe-p">Batch streaming 700+ BEI tickers in organized 50-stock chunks with automated
+                        suspension &amp; delisting filters.</p>
+                    <div class="pipe-visual">
+                        <svg viewBox="0 0 380 230" preserveAspectRatio="xMidYMid meet">
+                            <rect width="380" height="230" fill="#FFFFFF" />
+                            <text x="16" y="24" font-family="ui-monospace, monospace" font-size="10" font-weight="600"
+                                fill="#404040">700+ BEI Data Streams</text>
+
+                            <!-- Mini Ingestion Stream Rows (3 Aligned Cards) -->
+                            <g transform="translate(16, 38)">
+                                <!-- Row 1: BEI Ticker Streams -->
+                                <g transform="translate(0, 0)">
+                                    <rect x="0" y="0" width="348" height="50" fill="#FFFFFF" stroke="#EBEBEB"
+                                        stroke-width="1.2" rx="6" />
+                                    <rect x="8" y="8" width="42" height="16" fill="#0051C3" rx="8" />
+                                    <text x="29" y="16" font-family="Montserrat, sans-serif" font-size="7.5"
+                                        font-weight="700" fill="#FFFFFF" text-anchor="middle"
+                                        dominant-baseline="central">FEED</text>
+                                    <text x="56" y="21" font-family="Montserrat, sans-serif" font-size="11"
+                                        font-weight="700" fill="#404040">BEI TICKERS</text>
+                                    <text x="140" y="20" font-family="ui-monospace, monospace" font-size="8.5"
+                                        font-weight="500" fill="#595959">700+ Equities</text>
+                                    <text x="218" y="20" font-family="ui-monospace, monospace" font-size="8.5"
+                                        font-weight="600" fill="#0051C3">50-Chunk Batch</text>
+                                    <text x="300" y="20" font-family="ui-monospace, monospace" font-size="8.5"
+                                        font-weight="600" fill="#404040">100%</text>
+                                    <line x1="8" y1="30" x2="340" y2="30" stroke="#FAFAFA" stroke-width="1" />
+                                    <text x="8" y="42" font-family="Montserrat, sans-serif" font-size="8"
+                                        fill="#595959">OHLCV Price &amp; Volume · Auto-Sanitized Data Lake</text>
+                                </g>
+
+                                <!-- Row 2: Macro & Exchange Rates -->
+                                <g transform="translate(0, 56)">
+                                    <rect x="0" y="0" width="348" height="50" fill="#FFFFFF" stroke="#EBEBEB"
+                                        stroke-width="1.2" rx="6" />
+                                    <rect x="8" y="8" width="42" height="16" fill="#0051C3" rx="8" />
+                                    <text x="29" y="16" font-family="Montserrat, sans-serif" font-size="7"
+                                        font-weight="700" fill="#FFFFFF" text-anchor="middle"
+                                        dominant-baseline="central">MACRO</text>
+                                    <text x="56" y="21" font-family="Montserrat, sans-serif" font-size="11"
+                                        font-weight="700" fill="#404040">IHSG &amp; USD</text>
+                                    <text x="140" y="20" font-family="ui-monospace, monospace" font-size="8.5"
+                                        font-weight="500" fill="#595959">IHSG: 7,340</text>
+                                    <text x="218" y="20" font-family="ui-monospace, monospace" font-size="8.5"
+                                        font-weight="600" fill="#0051C3">USD: 15,820</text>
+                                    <text x="288" y="20" font-family="ui-monospace, monospace" font-size="8.5"
+                                        font-weight="600" fill="#404040">SYNCED</text>
+                                    <line x1="8" y1="30" x2="340" y2="30" stroke="#FAFAFA" stroke-width="1" />
+                                    <text x="8" y="42" font-family="Montserrat, sans-serif" font-size="8"
+                                        fill="#595959">Macroeconomic Regime · Sector Rotation Tracking</text>
+                                </g>
+
+                                <!-- Row 3: Financial News Sentiment -->
+                                <g transform="translate(0, 112)">
+                                    <rect x="0" y="0" width="348" height="50" fill="#FFFFFF" stroke="#EBEBEB"
+                                        stroke-width="1.2" rx="6" />
+                                    <rect x="8" y="8" width="42" height="16" fill="#0051C3" rx="8" />
+                                    <text x="29" y="16" font-family="Montserrat, sans-serif" font-size="7.5"
+                                        font-weight="700" fill="#FFFFFF" text-anchor="middle"
+                                        dominant-baseline="central">NEWS</text>
+                                    <text x="56" y="21" font-family="Montserrat, sans-serif" font-size="11"
+                                        font-weight="700" fill="#404040">SENTIMENT</text>
+                                    <text x="140" y="20" font-family="ui-monospace, monospace" font-size="8.5"
+                                        font-weight="500" fill="#595959">Indonesian Media</text>
+                                    <text x="218" y="20" font-family="ui-monospace, monospace" font-size="8.5"
+                                        font-weight="600" fill="#DE5052">Veto: -25%</text>
+                                    <text x="290" y="20" font-family="ui-monospace, monospace" font-size="8.5"
+                                        font-weight="600" fill="#404040">ACTIVE</text>
+                                    <line x1="8" y1="30" x2="340" y2="30" stroke="#FAFAFA" stroke-width="1" />
+                                    <text x="8" y="42" font-family="Montserrat, sans-serif" font-size="8"
+                                        fill="#595959">Negative Catalyst Scan · Extreme Risk Auto-Veto</text>
+                                </g>
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Step 2: Feature Embeddings Vector (Uniform 3-Row Monitor Card) -->
+                <div class="pipeline-cell">
+                    <span class="pipe-num">
+                        <span>02 · Feature Extraction</span>
+                    </span>
+                    <h3 class="pipe-h4">Feature Engine</h3>
+                    <p class="pipe-p">Precision calculation of 20+ technical indicators, sector relative strength
+                        rotations, and quantitative momentum vectors.</p>
+                    <div class="pipe-visual">
+                        <svg viewBox="0 0 380 230" preserveAspectRatio="xMidYMid meet">
+                            <rect width="380" height="230" fill="#FFFFFF" />
+                            <text x="16" y="24" font-family="ui-monospace, monospace" font-size="10" font-weight="600"
+                                fill="#404040">Feature Extraction &amp; Vectors</text>
+
+                            <!-- Mini Feature Layer Rows (3 Aligned Cards) -->
+                            <g transform="translate(16, 38)">
+                                <!-- Row 1: Technical Indicators -->
+                                <g transform="translate(0, 0)">
+                                    <rect x="0" y="0" width="348" height="50" fill="#FFFFFF" stroke="#EBEBEB"
+                                        stroke-width="1.2" rx="6" />
+                                    <rect x="8" y="8" width="42" height="16" fill="#0051C3" rx="8" />
+                                    <text x="29" y="16" font-family="Montserrat, sans-serif" font-size="7.5"
+                                        font-weight="700" fill="#FFFFFF" text-anchor="middle"
+                                        dominant-baseline="central">TECH</text>
+                                    <text x="56" y="21" font-family="Montserrat, sans-serif" font-size="11"
+                                        font-weight="700" fill="#404040">20+ SIGNALS</text>
+                                    <text x="140" y="20" font-family="ui-monospace, monospace" font-size="8.5"
+                                        font-weight="500" fill="#595959">RSI: 38.5</text>
+                                    <text x="218" y="20" font-family="ui-monospace, monospace" font-size="8.5"
+                                        font-weight="600" fill="#0051C3">MACD Cross</text>
+                                    <text x="290" y="20" font-family="ui-monospace, monospace" font-size="8.5"
+                                        font-weight="600" fill="#404040">CALC</text>
+                                    <line x1="8" y1="30" x2="340" y2="30" stroke="#FAFAFA" stroke-width="1" />
+                                    <text x="8" y="42" font-family="Montserrat, sans-serif" font-size="8"
+                                        fill="#595959">Momentum &amp; Exhaustion · Parameter Weight Tuning</text>
+                                </g>
+
+                                <!-- Row 2: Sector Rotations & Neural Tensors -->
+                                <g transform="translate(0, 56)">
+                                    <rect x="0" y="0" width="348" height="50" fill="#FFFFFF" stroke="#EBEBEB"
+                                        stroke-width="1.2" rx="6" />
+                                    <rect x="8" y="8" width="42" height="16" fill="#0051C3" rx="8" />
+                                    <text x="29" y="16" font-family="Montserrat, sans-serif" font-size="7"
+                                        font-weight="700" fill="#FFFFFF" text-anchor="middle"
+                                        dominant-baseline="central">VECTOR</text>
+                                    <text x="56" y="21" font-family="Montserrat, sans-serif" font-size="11"
+                                        font-weight="700" fill="#404040">EMBEDDINGS</text>
+                                    <text x="140" y="20" font-family="ui-monospace, monospace" font-size="8.5"
+                                        font-weight="500" fill="#595959">14D Vector</text>
+                                    <text x="218" y="20" font-family="ui-monospace, monospace" font-size="8.5"
+                                        font-weight="600" fill="#0051C3">RVOL: 2.4x</text>
+                                    <text x="286" y="20" font-family="ui-monospace, monospace" font-size="8.5"
+                                        font-weight="600" fill="#404040">EMBED</text>
+                                    <line x1="8" y1="30" x2="340" y2="30" stroke="#FAFAFA" stroke-width="1" />
+                                    <text x="8" y="42" font-family="Montserrat, sans-serif" font-size="8"
+                                        fill="#595959">Cross-Sector Relative Strength · Cluster Vectors</text>
+                                </g>
+
+                                <!-- Row 3: Quantitative Model Scorer -->
+                                <g transform="translate(0, 112)">
+                                    <rect x="0" y="0" width="348" height="50" fill="#FFFFFF" stroke="#EBEBEB"
+                                        stroke-width="1.2" rx="6" />
+                                    <rect x="8" y="8" width="42" height="16" fill="#0051C3" rx="8" />
+                                    <text x="29" y="16" font-family="Montserrat, sans-serif" font-size="7"
+                                        font-weight="700" fill="#FFFFFF" text-anchor="middle"
+                                        dominant-baseline="central">MODEL</text>
+                                    <text x="56" y="21" font-family="Montserrat, sans-serif" font-size="11"
+                                        font-weight="700" fill="#404040">XGBOOST ENGINE</text>
+                                    <text x="140" y="20" font-family="ui-monospace, monospace" font-size="8.5"
+                                        font-weight="500" fill="#595959">5-Yr History</text>
+                                    <text x="218" y="20" font-family="ui-monospace, monospace" font-size="8.5"
+                                        font-weight="600" fill="#0051C3">Tree Depth 14</text>
+                                    <text x="288" y="20" font-family="ui-monospace, monospace" font-size="8.5"
+                                        font-weight="600" fill="#404040">SCORED</text>
+                                    <line x1="8" y1="30" x2="340" y2="30" stroke="#FAFAFA" stroke-width="1" />
+                                    <text x="8" y="42" font-family="Montserrat, sans-serif" font-size="8"
+                                        fill="#595959">Gradient Boosted Trees · Alpha Probability Score</text>
+                                </g>
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Step 3: Multi-Signal Output Preview (Uniform 3-Row Monitor Card) -->
+                <div class="pipeline-cell">
+                    <span class="pipe-num">
+                        <span>03 · Output Signals</span>
+                    </span>
+                    <h3 class="pipe-h4">Execution Output</h3>
+                    <p class="pipe-p">Top 10 kandidat saham hasil skrining kuantitatif dengan target model statistik
+                        (+3.0%), stop loss disiplin (-1.5%), dan alokasi Half-Kelly generik. Sinyal riset, bukan order
+                        jual/beli. Saham berisiko rugi.</p>
+                    <div class="pipe-visual">
+                        <svg viewBox="0 0 380 230" preserveAspectRatio="xMidYMid meet">
+                            <rect width="380" height="230" fill="#FFFFFF" />
+                            <text x="16" y="24" font-family="ui-monospace, monospace" font-size="10" font-weight="600"
+                                fill="#404040">Top Ranked Buy Signals</text>
+
+                            <!-- Mini Signal Output Rows (3 Aligned Stock Candidate Cards) -->
+                            <g transform="translate(16, 38)">
+                                <!-- Row 1: BBCA.JK -->
+                                <g transform="translate(0, 0)">
+                                    <rect x="0" y="0" width="348" height="50" fill="#FFFFFF" stroke="#EBEBEB"
+                                        stroke-width="1.2" rx="6" />
+                                    <rect x="8" y="8" width="42" height="16" fill="#0051C3" rx="8" />
+                                    <text x="29" y="16" font-family="Montserrat, sans-serif" font-size="8"
+                                        font-weight="700" fill="#FFFFFF" text-anchor="middle"
+                                        dominant-baseline="central">BUY</text>
+                                    <text x="56" y="21" font-family="Montserrat, sans-serif" font-size="11"
+                                        font-weight="700" fill="#404040">BBCA.JK</text>
+                                    <text x="140" y="20" font-family="ui-monospace, monospace" font-size="8.5"
+                                        font-weight="500" fill="#595959">IDR 10,250</text>
+                                    <text x="218" y="20" font-family="ui-monospace, monospace" font-size="8.5"
+                                        font-weight="600" fill="#0051C3">TP +3.0%</text>
+                                    <text x="295" y="20" font-family="ui-monospace, monospace" font-size="8.5"
+                                        font-weight="600" fill="#404040">92%</text>
+                                    <line x1="8" y1="30" x2="340" y2="30" stroke="#FAFAFA" stroke-width="1" />
+                                    <text x="8" y="42" font-family="Montserrat, sans-serif" font-size="8"
+                                        fill="#595959">Kelly: 14.2% · Stop Loss: -1.5% · 5/5 Consensus</text>
+                                </g>
+
+                                <!-- Row 2: BBRI.JK -->
+                                <g transform="translate(0, 56)">
+                                    <rect x="0" y="0" width="348" height="50" fill="#FFFFFF" stroke="#EBEBEB"
+                                        stroke-width="1.2" rx="6" />
+                                    <rect x="8" y="8" width="42" height="16" fill="#0051C3" rx="8" />
+                                    <text x="29" y="16" font-family="Montserrat, sans-serif" font-size="8"
+                                        font-weight="700" fill="#FFFFFF" text-anchor="middle"
+                                        dominant-baseline="central">BUY</text>
+                                    <text x="56" y="21" font-family="Montserrat, sans-serif" font-size="11"
+                                        font-weight="700" fill="#404040">BBRI.JK</text>
+                                    <text x="140" y="20" font-family="ui-monospace, monospace" font-size="8.5"
+                                        font-weight="500" fill="#595959">IDR 4,850</text>
+                                    <text x="218" y="20" font-family="ui-monospace, monospace" font-size="8.5"
+                                        font-weight="600" fill="#0051C3">TP +3.0%</text>
+                                    <text x="295" y="20" font-family="ui-monospace, monospace" font-size="8.5"
+                                        font-weight="600" fill="#404040">88%</text>
+                                    <line x1="8" y1="30" x2="340" y2="30" stroke="#FAFAFA" stroke-width="1" />
+                                    <text x="8" y="42" font-family="Montserrat, sans-serif" font-size="8"
+                                        fill="#595959">Kelly: 12.0% · Stop Loss: -1.5% · 5/5 Consensus</text>
+                                </g>
+
+                                <!-- Row 3: TLKM.JK -->
+                                <g transform="translate(0, 112)">
+                                    <rect x="0" y="0" width="348" height="50" fill="#FFFFFF" stroke="#EBEBEB"
+                                        stroke-width="1.2" rx="6" />
+                                    <rect x="8" y="8" width="42" height="16" fill="#0051C3" rx="8" />
+                                    <text x="29" y="16" font-family="Montserrat, sans-serif" font-size="8"
+                                        font-weight="700" fill="#FFFFFF" text-anchor="middle"
+                                        dominant-baseline="central">BUY</text>
+                                    <text x="56" y="21" font-family="Montserrat, sans-serif" font-size="11"
+                                        font-weight="700" fill="#404040">TLKM.JK</text>
+                                    <text x="140" y="20" font-family="ui-monospace, monospace" font-size="8.5"
+                                        font-weight="500" fill="#595959">IDR 2,940</text>
+                                    <text x="218" y="20" font-family="ui-monospace, monospace" font-size="8.5"
+                                        font-weight="600" fill="#0051C3">TP +3.0%</text>
+                                    <text x="295" y="20" font-family="ui-monospace, monospace" font-size="8.5"
+                                        font-weight="600" fill="#404040">85%</text>
+                                    <line x1="8" y1="30" x2="340" y2="30" stroke="#FAFAFA" stroke-width="1" />
+                                    <text x="8" y="42" font-family="Montserrat, sans-serif" font-size="8"
+                                        fill="#595959">Kelly: 10.5% · Stop Loss: -1.5% · 5/5 Consensus</text>
+                                </g>
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 03: SIMULASI BACKTEST (BUKAN TRACK RECORD NYATA) -->
+        <section class="section" id="performance">
+            <div class="section-hdr reveal">
+                <h2>Simulasi Backtest &amp; Metodologi</h2>
+                <span>03 · Performance Recap</span>
+            </div>
+            <p class="legal-microcopy reveal" style="margin:0 0 16px"><span class="sample-badge"
+                    style="margin-left:0;margin-right:8px">Simulasi backtest</span>Angka historis di bawah berasal dari
+                simulasi backtest internal (gross-of-cost, tanpa penyesuaian penuh biaya/slippage/dampak pasar) — bukan
+                hasil nyata dan bukan jaminan. Metodologi teraudit belum dipublikasikan; angka dapat berubah setelah
+                pipeline tunggal + audit independen.</p>
+
+            <div class="metrics-bar reveal sim-watermark">
+                <!-- Metric 1: Win Rate -->
+                <div class="metric-item">
+                    <span class="m-badge audit">SIMULASI INTERNAL</span>
+                    <!-- Angka diisi dari /api/audit/recap. Tidak ada angka hardcode:
+                         klaim publik wajib sama dengan database (audit D-02). -->
+                    <div class="m-val" data-stat="win-rate">—</div>
+                    <div class="m-accent-line green"></div>
+                    <div class="m-lbl">Win Rate Simulasi (belum teraudit)</div>
+                    <div class="m-sub" data-stat="win-loss">Memuat data audit…</div>
+                </div>
+
+                <!-- Metric 2: Cumulative Return -->
+                <div class="metric-item">
+                    <span class="m-badge alpha">SIMULASI HIPOTETIS</span>
+                    <div class="m-val highlight-red" data-stat="total-profit">—</div>
+                    <div class="m-accent-line"></div>
+                    <div class="m-lbl">Jumlah Return Terealisasi (simulasi)</div>
+                    <div class="m-sub">Penjumlahan return per sinyal dari DB audit, gross-of-cost</div>
+                </div>
+
+                <!-- Metric 3: Universe Coverage -->
+                <div class="metric-item">
+                    <span class="m-badge tests">MARKET COVERAGE</span>
+                    <div class="m-val">700+</div>
+                    <div class="m-accent-line dark"></div>
+                    <div class="m-lbl">BEI Equities Screened Daily</div>
+                    <div class="m-sub">100% Market Universe Scanned at 16:05 WIB</div>
+                </div>
+
+                <!-- Metric 4: volume sinyal teraudit (menggantikan "<5 ms" yang
+                     bukan hasil pengukuran — audit C-10) -->
+                <div class="metric-item">
+                    <span class="m-badge cache">AUDIT TRACK RECORD</span>
+                    <div class="m-val" data-stat="total-signals">—</div>
+                    <div class="m-accent-line dark"></div>
+                    <div class="m-lbl">Sinyal Tercatat di DB Audit</div>
+                    <div class="m-sub" data-stat="pending">Termasuk sinyal yang belum diputus</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── CTA SECTION & THE LAST PUSH ──────────────────────── -->
+        <section class="cta-wrap reveal" id="cta-section">
+            <!-- Subtle Dashed Mathematical Curve Background Graphics -->
+            <div class="cta-trajectory-bg" aria-hidden="true">
+                <svg viewBox="0 0 1000 480" preserveAspectRatio="xMidYMid meet">
+                    <!-- Concentric Target Coordinates Behind Button -->
+                    <circle cx="500" cy="220" r="180" stroke="#EBEBEB" stroke-width="0.8" stroke-dasharray="4 6"
+                        opacity="0.6" />
+                    <circle cx="500" cy="220" r="110" stroke="#EBEBEB" stroke-width="0.8" stroke-dasharray="3 5"
+                        opacity="0.4" />
+
+                    <!-- Ascending Compound Growth Trajectory -->
+                    <path d="M 40 440 C 280 440, 360 320, 500 220 C 640 120, 780 80, 960 30" fill="none"
+                        stroke="#EBEBEB" stroke-width="1.5" stroke-dasharray="5 5" />
+
+                    <!-- Key Data Nodes Along Trajectory -->
+                    <circle cx="180" cy="380" r="4" fill="#404040" />
+                    <circle cx="340" cy="320" r="4.5" fill="#404040" />
+
+                    <!-- Central Glowing Cobalt Blue Highlight Dot Aligned Directly with the CTA Button -->
+                    <circle cx="500" cy="220" r="7" fill="#0051C3" stroke="#FFFFFF" stroke-width="2" />
+                    <circle cx="500" cy="220" r="14" fill="none" stroke="#0051C3" stroke-width="1"
+                        stroke-dasharray="2 2" />
+                    <circle cx="500" cy="220" r="22" fill="none" stroke="#0051C3" stroke-width="0.7" opacity="0.5" />
+
+                    <circle cx="680" cy="130" r="5" fill="#404040" />
+                    <circle cx="860" cy="70" r="5.5" fill="#404040" />
+                </svg>
+            </div>
+
+            <div class="cta-bracket-top">Riset Kuantitatif Harian · 16:05 WIB</div>
+            <h2>Lihat Kandidat Hasil Skrining Sebelum Market Open</h2>
+            <p>Top 10 kandidat skrining kuantitatif. Konsensus 5 agen. Target model +3.0%. Alokasi generik Half-Kelly
+                (bukan saran personal). Sinyal riset — bukan perintah beli/jual. Saham berisiko rugi.</p>
+
+            <!-- Closing Proof Strip -->
+            <div class="cta-proof-strip">
+                <div class="cta-proof-item">
+                    <span class="cta-proof-k">SIM WIN RATE*</span>
+                    <span class="cta-proof-v" data-stat="win-rate">—</span>
+                </div>
+                <div class="cta-proof-item">
+                    <span class="cta-proof-k">CYCLE TIME</span>
+                    <span class="cta-proof-v">16:05 WIB</span>
+                </div>
+                <div class="cta-proof-item">
+                    <span class="cta-proof-k">RISK ASYMMETRY</span>
+                    <span class="cta-proof-v">2:1 RATIO</span>
+                </div>
+                <div class="cta-proof-item">
+                    <span class="cta-proof-k">ACCESS TIER</span>
+                    <span class="cta-proof-v">FREE / OPEN</span>
+                </div>
+            </div>
+
+            <!-- Helin Cobalt Blue Action Button -->
+            <a href="dashboard.html" class="btn-launch-primary">
+                Launch AKSA Terminal →
+            </a>
+            <div class="cta-subnote">
+                Transparent signals with full agent reasoning and interactive charts included.
+            </div>
+        </section>
+
+        <!-- FOOTER (CLEAN 3-COLUMN ARCHITECTURE) -->
+        <footer class="footer" role="contentinfo">
+            <div class="footer-grid">
+                <!-- Col 1: Brand & Mission -->
+                <div class="footer-col">
+                    <div class="footer-title">AKSA<span class="accent">.</span></div>
+                    <p class="footer-desc">
+                        Quantitative Stock Intelligence — autonomous screener engineered for the Indonesia Stock
+                        Exchange (IDX / BEI). Evaluates 700+ equities daily using quantitative decision trees, 20+
+                        technical indicators, and multi-agent risk consensus.
+                    </p>
+                    <div class="footer-status-pill">
+                        <span class="footer-status-dot"></span>
+                        <span>Engine Online · Daily Scan 16:05 WIB</span>
+                    </div>
+                </div>
+
+                <!-- Col 2: Terminal Navigation -->
+                <div class="footer-col">
+                    <div class="footer-title">NAVIGATION</div>
+                    <div class="footer-links">
+                        <a href="dashboard.html">Screener Terminal →</a>
+                        <a href="#features">Architecture Specs</a>
+                        <a href="#pipeline">Execution Pipeline</a>
+                        <a href="#performance">Performance Audit</a>
+                    </div>
+                </div>
+
+                <!-- Col 3: Community & Feeds -->
+                <div class="footer-col">
+                    <div class="footer-title">COMMUNITY &amp; FEEDS</div>
+                    <div class="footer-links">
+                        <a href="https://t.me/aksascreenerbot" target="_blank" rel="noopener noreferrer">Telegram Alert
+                            Feed</a>
+                        <a href="dashboard.html">Live Market Signals</a>
+                        <a href="#performance">Historical Track Record</a>
+                        <a href="#features">Risk Methodology</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom Bar & Disclaimer -->
+            <div class="footer-bottom">
+                <div class="footer-disclaimer">
+                    <strong>Disclaimer:</strong> Konten ini riset kuantitatif untuk edukasi — BUKAN nasihat/rekomendasi
+                    investasi. Saham berisiko rugi. Angka bertanda * adalah hasil simulasi backtest hipotetis
+                    (gross-of-cost), bukan hasil nyata, dan kinerja masa lalu tidak menjamin hasil. Keputusan &amp;
+                    risiko milik Anda (DYOR). AKSA tidak terafiliasi sekuritas mana pun; skor = output statistik, bukan
+                    jaminan.
+                </div>
+                <div class="footer-copyright">
+                    <span>© 2026 AKSA · Quantitative Stock Intelligence · All Rights Reserved</span>
+                    <span>BEI · IDX Real-Time Data Pipeline</span>
+                </div>
+            </div>
+        </footer>
+
+    </div> <!-- End .page-content -->
+
+    <!-- RIGHT ARCHITECTURAL SPINE / INTERACTIVE SLIDER RAIL (hiasan; sembunyi dari SR) -->
+    <aside class="page-spine" id="page-spine" aria-hidden="true">
+        <span class="spine-label" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" title="Back to top">BEI ·
+            IDX</span>
+
+        <!-- Interactive Track Area -->
+        <div class="spine-track-container" id="spine-track-container" title="Click or drag to navigate">
+            <div class="spine-track-line" id="spine-track-line">
+                <!-- Section Pips with Tooltips -->
+                <div class="spine-pip active" data-target="hero">
+                    <span class="pip-tooltip">Hero Section</span>
+                </div>
+                <div class="spine-pip" data-target="live-intelligence">
+                    <span class="pip-tooltip">00 · Market Signals</span>
+                </div>
+                <div class="spine-pip" data-target="features">
+                    <span class="pip-tooltip">01 · Architecture</span>
+                </div>
+                <div class="spine-pip" data-target="pipeline">
+                    <span class="pip-tooltip">02 · Pipeline</span>
+                </div>
+                <div class="spine-pip" data-target="performance">
+                    <span class="pip-tooltip">03 · Backtest Simulasi</span>
+                </div>
+                <div class="spine-pip" data-target="cta-section">
+                    <span class="pip-tooltip">Lihat Kandidat Skrining</span>
+                </div>
+            </div>
+
+            <!-- Tactile Draggable Slider Thumb (hiasan; fokus keyboard nonaktif karena aside aria-hidden) -->
+            <div class="spine-thumb" id="spine-thumb" title="Drag to scroll" aria-hidden="true">
+                <span class="thumb-grip"></span>
+                <span class="thumb-grip"></span>
+            </div>
+        </div>
+
+        <div class="spine-status-bottom">
+            <div class="spine-dot"></div>
+            <span class="spine-status-text">SYNCED</span>
+        </div>
+    </aside>
+
+    <!-- SCRIPT FOR IN/OUT SCROLL ANIMATIONS & INTERACTIVITY -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            document.body.classList.add('page-loaded');
+
+            // In / Out Scroll Observer for smooth entrance/exit reveals
+            const revealElements = document.querySelectorAll('.reveal');
+
+            const observerOptions = {
+                threshold: 0.15,
+                rootMargin: '0px 0px -40px 0px'
+            };
+
+            const revealObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                    }
+                });
+            }, observerOptions);
+
+            revealElements.forEach(el => revealObserver.observe(el));
+
+            // ── Zero-Latency Interactive Right Spine Slider & Navigation ──
+            const trackContainer = document.getElementById('spine-track-container');
+            const spineThumb = document.getElementById('spine-thumb');
+            const pips = document.querySelectorAll('.spine-pip');
+
+            let isDragging = false;
+            let scrollTicking = false;
+
+            function getThumbMetrics() {
+                const trackHeight = trackContainer ? trackContainer.clientHeight : 1;
+                const thumbHeight = spineThumb ? spineThumb.offsetHeight : 52;
+                const halfThumb = thumbHeight / 2;
+                const playableHeight = Math.max(trackHeight - thumbHeight, 1);
+                return { trackHeight, thumbHeight, halfThumb, playableHeight };
+            }
+
+            function updateThumbFromScroll() {
+                if (isDragging || !trackContainer || !spineThumb) return;
+                const scrollY = window.scrollY || window.pageYOffset;
+                const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+                const percent = maxScroll > 0 ? Math.min(Math.max(scrollY / maxScroll, 0), 1) : 0;
+
+                const { halfThumb, playableHeight } = getThumbMetrics();
+                const topPx = halfThumb + percent * playableHeight;
+                spineThumb.style.top = `${topPx}px`;
+                spineThumb.setAttribute('aria-valuenow', Math.round(percent * 100));
+
+                // Update active section pip
+                const scrollCenter = scrollY + window.innerHeight * 0.35;
+                pips.forEach(pip => {
+                    const targetId = pip.getAttribute('data-target');
+                    const targetEl = document.getElementById(targetId);
+                    if (targetEl) {
+                        const top = targetEl.offsetTop;
+                        const height = targetEl.offsetHeight;
+                        if (scrollCenter >= top && scrollCenter < top + height) {
+                            pips.forEach(p => p.classList.remove('active'));
+                            pip.classList.add('active');
+                        }
+                    }
+                });
+            }
+
+            // High-Performance Zero-Delay Scroll Sync with rAF
+            window.addEventListener('scroll', () => {
+                if (!scrollTicking) {
+                    requestAnimationFrame(() => {
+                        updateThumbFromScroll();
+                        scrollTicking = false;
+                    });
+                    scrollTicking = true;
+                }
+            }, { passive: true });
+
+            window.addEventListener('resize', updateThumbFromScroll, { passive: true });
+
+            function scrollPageToPosition(clientY, instant = true) {
+                if (!trackContainer) return;
+                const rect = trackContainer.getBoundingClientRect();
+                const { halfThumb, playableHeight } = getThumbMetrics();
+
+                const relativeY = clientY - rect.top - halfThumb;
+                const clampedY = Math.min(Math.max(relativeY, 0), playableHeight);
+                const percent = playableHeight > 0 ? clampedY / playableHeight : 0;
+                const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+                const targetScrollY = percent * maxScroll;
+
+                if (spineThumb) {
+                    const topPx = halfThumb + clampedY;
+                    spineThumb.style.top = `${topPx}px`;
+                    spineThumb.setAttribute('aria-valuenow', Math.round(percent * 100));
+                }
+
+                if (instant) {
+                    window.scrollTo(0, targetScrollY);
+                } else {
+                    window.scrollTo({
+                        top: targetScrollY,
+                        behavior: 'smooth'
+                    });
+                }
+            }
+
+            // Pointerdown on Track or Thumb -> Instant 1:1 Response with Zero Delay & Bounded Range
+            if (trackContainer) {
+                trackContainer.addEventListener('pointerdown', (e) => {
+                    if (e.target.closest('.spine-pip')) return;
+                    isDragging = true;
+                    if (spineThumb) spineThumb.classList.add('is-dragging');
+                    trackContainer.setPointerCapture(e.pointerId);
+                    scrollPageToPosition(e.clientY, true);
+                    e.preventDefault();
+                });
+
+                trackContainer.addEventListener('pointermove', (e) => {
+                    if (!isDragging) return;
+                    scrollPageToPosition(e.clientY, true);
+                });
+
+                const endDrag = (e) => {
+                    if (isDragging) {
+                        isDragging = false;
+                        if (spineThumb) spineThumb.classList.remove('is-dragging');
+                        try { trackContainer.releasePointerCapture(e.pointerId); } catch (_) { }
+                        updateThumbFromScroll();
+                    }
+                };
+
+                trackContainer.addEventListener('pointerup', endDrag);
+                trackContainer.addEventListener('pointercancel', endDrag);
+            }
+
+            function smoothScrollToTarget(targetId) {
+                if (targetId === 'hero' || targetId === '' || targetId === 'top') {
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                    return;
+                }
+                const targetEl = document.getElementById(targetId);
+                if (targetEl) {
+                    const navHeight = 65;
+                    const elementTop = targetEl.getBoundingClientRect().top + window.pageYOffset;
+                    window.scrollTo({
+                        top: Math.max(elementTop - navHeight, 0),
+                        behavior: 'smooth'
+                    });
+                }
+            }
+
+            // Click on section pips with smooth jump
+            pips.forEach(pip => {
+                pip.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    const targetId = pip.getAttribute('data-target');
+                    smoothScrollToTarget(targetId);
+                });
+            });
+
+            // Smooth scroll for top nav links, brand logo, and hero jump buttons
+            document.querySelectorAll('.nav-brand, .nav-links a[href^="#"], .hero-cta-actions a[href^="#"], .hero-actions a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    const href = this.getAttribute('href');
+                    if (href && href.startsWith('#')) {
+                        e.preventDefault();
+                        const targetId = href.substring(1);
+                        smoothScrollToTarget(targetId);
+                    }
+                });
+            });
+
+            // Mobile navigation menu toggle and auto-close
+            const navMobileToggle = document.getElementById('navMobileToggle');
+            const navLinks = document.getElementById('navLinks');
+
+            if (navMobileToggle && navLinks) {
+                navMobileToggle.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    const isOpen = navLinks.classList.toggle('is-open');
+                    navMobileToggle.classList.toggle('is-active', isOpen);
+                    navMobileToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+                });
+
+                navLinks.querySelectorAll('a').forEach(link => {
+                    link.addEventListener('click', () => {
+                        navLinks.classList.remove('is-open');
+                        navMobileToggle.classList.remove('is-active');
+                        navMobileToggle.setAttribute('aria-expanded', 'false');
+                    });
+                });
+
+                document.addEventListener('click', (e) => {
+                    if (!navLinks.contains(e.target) && !navMobileToggle.contains(e.target)) {
+                        navLinks.classList.remove('is-open');
+                        navMobileToggle.classList.remove('is-active');
+                        navMobileToggle.setAttribute('aria-expanded', 'false');
+                    }
+                });
+            }
+
+            // Keyboard navigation
+            if (spineThumb) {
+                spineThumb.addEventListener('keydown', (e) => {
+                    const step = 150;
+                    if (e.key === 'ArrowDown' || e.key === 'PageDown') {
+                        window.scrollBy({ top: step, behavior: 'smooth' });
+                        e.preventDefault();
+                    } else if (e.key === 'ArrowUp' || e.key === 'PageUp') {
+                        window.scrollBy({ top: -step, behavior: 'smooth' });
+                        e.preventDefault();
+                    } else if (e.key === 'Home') {
+                        window.scrollTo({ top: 0, behavior: 'smooth' });
+                        e.preventDefault();
+                    } else if (e.key === 'End') {
+                        window.scrollTo({ top: document.documentElement.scrollHeight, behavior: 'smooth' });
+                        e.preventDefault();
+                    }
+                });
+            }
+
+            // Initialize positioning on load
+            setTimeout(updateThumbFromScroll, 50);
+        });
+
+        // --- Angka performa dari database, bukan hardcode (audit D-02) ---
+        (function hydratePerformanceStats() {
+            const set = (key, text) => {
+                document.querySelectorAll('[data-stat="' + key + '"]').forEach(el => {
+                    el.textContent = text;
+                });
+            };
+            const unavailable = () => {
+                set('win-rate', '—');
+                set('win-loss', 'Data audit belum tersedia');
+                set('total-profit', '—');
+                set('total-signals', '—');
+            };
+            fetch('/api/audit/recap', { headers: { 'Accept': 'application/json' } })
+                .then(r => (r.ok ? r.json() : Promise.reject(new Error('HTTP ' + r.status))))
+                .then(body => {
+                    const s = (body && body.summary) || {};
+                    if (!Number.isFinite(Number(s.total_signals))) {
+                        unavailable();
+                        return;
+                    }
+                    const decided = Number(s.win_count || 0) + Number(s.loss_count || 0);
+                    set('win-rate', decided > 0 ? Number(s.win_rate).toFixed(1) + '%' : '—');
+                    set('win-loss', decided > 0
+                        ? `${s.win_count} SIM-WIN / ${s.loss_count} SIM-LOSS · ${decided} sinyal diputus`
+                        : 'Belum ada sinyal yang diputus');
+                    const profit = Number(s.total_profit_pct || 0);
+                    set('total-profit', (profit >= 0 ? '+' : '') + profit.toFixed(1) + '%');
+                    set('total-signals', String(s.total_signals));
+                    set('pending', `${Number(s.pending_count || 0)} sinyal masih PENDING`);
+                })
+                .catch(unavailable);
+        })();
+
+        // Page Exit Transition
+        document.querySelectorAll('a[href="dashboard.html"]').forEach(link => {
+            link.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.body.classList.remove('page-loaded');
+                document.body.classList.add('page-exiting');
+                setTimeout(() => {
+                    window.location.href = this.getAttribute('href');
+                }, 250);
+            });
+        });
+    </script>
+</body>
+
+</html>

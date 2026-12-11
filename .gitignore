@@ -1,0 +1,84 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# ── Python ──────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+tmp/
+
+# ── Jupyter ──────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+!notebooks/*.ipynb
+
+# ── Data & Models (bisa besar, jangan di-push ke GitHub) ─
+data/raw/
+data/processed/
+data/stock_market.db*
+*.duckdb
+data/*.duckdb
+data/*.json
+!data/latest_recommendations.json
+# Snapshot sebelumnya: fallback baca bila snapshot terbaru rusak (C-01).
+# JSON kecil & bisa di-merge, aman untuk di-commit (beda dengan DB biner).
+!data/latest_recommendations.prev.json
+!data/audit_seed_snapshot.json
+# SQLite runtime state: JANGAN di-track (DB + WAL/SHM + backup).
+# Riwayat audit hidup di volume/backup, bukan di git (audit 2026-10-30, C-03).
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/*.db-journal
+# models/*.pkl   # Dikecualikan supaya bisa dipakai GitHub Actions
+# models/*.joblib
+models/*.model
+models/*.json
+!models/.gitkeep
+
+# ── Logs & Airflow ───────────────────────────────────────
+logs/
+*.log
+airflow.cfg
+airflow.db
+airflow-webserver.pid
+
+# ── Environment / Secrets ────────────────────────────────
+.env
+.env.*
+*.env
+secrets.yaml
+
+# ── OS, Editor & AI Assistants ──────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.claude/
+.agents/
+*.swp
+
+# ── Internal Documentation / Agent Docs ────────────────
+AGENTS.md
+CLAUDE.md
+DESIGN.md
+PROJECT_OVERVIEW.md
+AUDIT_REVIEW.md
+memory/
+
+# ── Docker ───────────────────────────────────────────────
+# (docker-compose.yml dan Dockerfile tetap di-track)
+
+# ── Lightweight Charts (file besar, pakai CDN atau ambil manual) ─
+# Uncomment baris di bawah jika ingin exclude library lokal:
+# dashboard/frontend/js/lightweight-charts.js
+
+# Backup harian DB audit (VACUUM INTO) hidup di volume, bukan di git.
+data/backups/
